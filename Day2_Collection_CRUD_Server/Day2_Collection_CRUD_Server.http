@@ -1,0 +1,6 @@
+@Day2_Collection_CRUD_Server_HostAddress = http://localhost:5263
+
+GET {{Day2_Collection_CRUD_Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
